@@ -1,3 +1,8 @@
+# Downloading any released build of Blender
+
+Go to this page: https://download.blender.org/release/
+
+
 # Setting manually the name of the textures
 
 On the Material's Toolbar, roll down into `MU Shader`, expand it and look for the text box **below** `Name`:
